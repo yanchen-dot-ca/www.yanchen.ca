@@ -2,12 +2,12 @@
   "title": "Zgram",
   "bundle_id": "ca.yanchen.telegram",
   "version": "13.5",
-  "build": "10002",
+  "build": "10003",
   "signing": "Ad Hoc",
   "aps_environment": "production",
   "extensions": 6,
   "registered_devices": 4,
   "expires": "2027-12-14T20:42:02Z",
-  "sha256": "c14652f2c9e0f6bbb1689888b7bd00a2b5e3ed2ecde1d82ebaf05a26d0a336ce",
-  "size": 89732289
+  "sha256": "09a8d7f2233271e614ba78a253c0c1a5df1baa554f209797e342c08b02a843d5",
+  "size": 89740674
 }
