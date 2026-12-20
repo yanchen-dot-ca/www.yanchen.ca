@@ -2,12 +2,12 @@
   "title": "TelegramZ",
   "bundle_id": "ca.yanchen.telegram",
   "version": "13.5",
-  "build": "10019",
+  "build": "10024",
   "signing": "Ad Hoc",
   "aps_environment": "production",
   "extensions": 6,
   "registered_devices": 4,
   "expires": "2027-12-14T20:42:02Z",
-  "sha256": "bbe9ca566250a1ce8432188bf356da8b49794fd5ae5fb051f34e38386fc2af58",
-  "size": 89827790
+  "sha256": "cadc006816d763d822db50e2bf02dc25c0964cf68b45570ed7daac6d02b5737c",
+  "size": 90553469
 }
