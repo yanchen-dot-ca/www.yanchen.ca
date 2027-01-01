@@ -25,9 +25,16 @@
   <h2>Vault Storage</h2>
   <p>New vaults start on this device only. Automatic locking, Recently Deleted retention, and library filters are set separately for each vault on this device.</p>
   <p>Each vault has its own storage setting. You can change it in Settings. <strong>On This Device Only</strong> — Vault files and keys stay on this device and are excluded from device backups. Save a manual backup before deleting Byroll or changing phones. Switching to local storage leaves existing iCloud files and keys in place. <strong>Encrypted iCloud Sync</strong> — Encrypted files sync through iCloud Drive. PIN-protected keys sync separately through iCloud Keychain.</p>
+  <p>Optional decoy names are encrypted on this device and shown only in the parent vault. Keep background locking on because iOS may miss brief screen locks.</p>
+
+  <h2>Sharing and exports</h2>
+  <p>By default, sharing sends a re-encoded copy of the current version without embedded location or camera details. You can include selected details. Unmodified originals and unencrypted exports can contain sensitive metadata. Originals may reveal content hidden by edits. Recipients and storage providers may keep copies.</p>
+  <p>Enter the current vault PIN to authorize an unencrypted export. After an interruption, check Backup &amp; Export for a folder name. Find the incomplete folder in Files and delete it, including from Recently Deleted if necessary. Check the provider for synced copies.</p>
 
   <h2>Waiting for iCloud</h2>
   <p>Open <strong>Settings → Sync</strong> to see which items are on this iPhone, which are waiting to transfer, and whether the vault key is available here. Check your internet connection and available iPhone and iCloud storage. Use the same Apple Account on both devices and check iCloud Drive and iCloud Keychain separately.</p>
+  <p>Under Sync, review iCloud File Conflicts before resolving a version. A successful file sync cannot confirm access to the key on another device. Open the vault there before erasing this device.</p>
+  <p>If the PIN is accepted but storage is unavailable, keep Byroll installed, check device space and retry. In Backup &amp; Export, Export Available Items saves verified local originals without waiting for iCloud. Check the report before closing it. This unencrypted export may omit files and cannot replace a backup.</p>
 
   <h2>Moving to a new iPhone</h2>
   <p>On the old iPhone, wait for file sync to finish. On the new iPhone, sign in to the same Apple Account, then open Byroll with your existing PIN after its key arrives. Confirm your items have arrived and open a few photos and videos before erasing the old device.</p>

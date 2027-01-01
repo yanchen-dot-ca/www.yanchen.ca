@@ -36,6 +36,11 @@
   <p><strong>Encrypted iCloud Sync</strong> — Encrypted files sync through iCloud Drive. PIN-protected keys sync separately through iCloud Keychain.</p>
   <p>Byroll support cannot retrieve a forgotten main vault PIN or reconstruct a missing vault key. If every copy of the key is lost, the correct PIN alone cannot open the encrypted files. A vault that created a decoy can change that decoy’s PIN or delete it.</p>
   <p>Deleting a decoy also affects nested vaults and can discard unsynced changes. Device-only deletion leaves earlier cloud copies intact. For a synced decoy, deletion propagates as devices sync. Local copies on disconnected devices may remain.</p>
+  <p>Optional decoy names are encrypted on this device and shown only in the parent vault. Keep background locking on because iOS may miss brief screen locks.</p>
+  <p>When iCloud reports a conflict, Byroll checks the versions and resolves equivalent copies. If versions differ, verified copies are kept encrypted on this device outside regular backups.</p>
+
+  <h2>Sharing and exports</h2>
+  <p>By default, sharing sends a re-encoded copy of the current version without embedded location or camera details. You can include selected details. Unmodified originals and unencrypted exports can contain sensitive metadata. Originals may reveal content hidden by edits. Recipients and storage providers may keep copies.</p>
 
   <h2>Maps and location</h2>
   <p>If a photo or video has location metadata, opening its Info view can request a map of the approximate area from Apple Maps. Byroll uses the exact coordinate on the iPhone to place the pin. Tapping the map passes the exact location to Apple Maps. <a href="https://www.apple.com/legal/privacy/data/en/apple-maps/">Apple Maps privacy information</a></p>
@@ -43,6 +48,7 @@
   <h2>Retention and deletion</h2>
   <p>You can move vault items back to Apple Photos or delete them in Byroll. By default, deleted vault items remain encrypted and recoverable for 30 days in Recently Deleted. You can permanently delete them sooner or turn off retention for future deletions. Expired files are removed when the vault is open and sync permits. Synced deletion changes may take time to reach iCloud and your other devices. When you move an item into the vault and approve deleting its original, Apple Photos may keep that original in its Recently Deleted collection for up to 30 days. You can review or remove it there. <a href="https://support.apple.com/en-us/104967">Apple Photos deletion information</a></p>
   <p>Apple handles its services under its own privacy policy. <a href="https://www.apple.com/privacy/">Apple Privacy</a></p>
+  <p>Byroll keeps encrypted deletion markers to prevent older copies from reappearing. It removes obsolete item records after verification. Offline devices, earlier backups and legacy indexes may retain information.</p>
 
   <h2>Support and privacy requests</h2>
   <p>If you email support, we receive the sender address and the details you choose to provide. We use them to answer your request and keep the correspondence as needed to resolve it and meet applicable obligations. You can ask about our data practices or request deletion of support correspondence by emailing <a href="mailto:yan.chen.im@gmail.com?subject=Byroll%20Privacy">yan.chen.im@gmail.com</a>.</p>
