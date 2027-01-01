@@ -20,7 +20,8 @@
   <h1>Byroll Privacy Policy</h1>
   <p>Byroll is provided by Yan Chen. The app does not require a Byroll account or display ads. The developer does not receive your vault contents or PIN through the app.</p>
 
-  <h2>Optional usage analytics</h2>
+  <h2>Usage analytics</h2>
+  <p><strong>Byroll no longer includes Firebase Analytics or sends usage analytics. The following information applies only to earlier builds with the Share Usage Analytics switch.</strong></p>
   <p>While usage analytics is enabled, Byroll sends usage statistics to Google Analytics for Firebase to help improve the app. Google Analytics records basic app activity such as sessions, plus an app installation identifier, app and device information, and approximate region. Byroll also records when setup finishes, when you change the app language, and when you open help. Analytics never contains photos, videos, filenames, PINs, vault identifiers, or information about decoy vaults.</p>
   <p>Share Usage Analytics is on by default. You can turn it on or off at any time in Privacy &amp; Support. Turning it off stops collection, clears analytics data still on your device, and resets the analytics identifier. Information already sent follows the <a href="https://support.google.com/analytics/answer/7667196?hl=en">Google Analytics retention settings</a>. You can email us using the address below with privacy or deletion requests.</p>
 
@@ -29,14 +30,18 @@
   <p>If you turn on Lock When Face Down, motion readings are used on your iPhone to detect when to lock the vault.</p>
 
   <h2>Where your files and key are stored</h2>
-  <p>Vault media and metadata are encrypted on your iPhone. When iCloud Drive is available for your vault, Byroll syncs encrypted copies through your Apple Account. The PIN-protected vault key is stored separately in Apple Keychain and can sync through iCloud Keychain. You can manage access to these services in your Apple Account settings.</p>
+  <p>New vaults start on this device only. Automatic locking, Recently Deleted retention, and library filters are set separately for each vault on this device.</p>
+  <p>Vault media and metadata are encrypted on your iPhone. Each vault has its own storage setting. You can change it in Settings.</p>
+  <p><strong>On This Device Only</strong> — Vault files and keys stay on this device and are excluded from device backups. Save a manual backup before deleting Byroll or changing phones. Switching to local storage leaves existing iCloud files and keys in place.</p>
+  <p><strong>Encrypted iCloud Sync</strong> — Encrypted files sync through iCloud Drive. PIN-protected keys sync separately through iCloud Keychain.</p>
   <p>Byroll support cannot retrieve a forgotten main vault PIN or reconstruct a missing vault key. If every copy of the key is lost, the correct PIN alone cannot open the encrypted files. A vault that created a decoy can change that decoy’s PIN or delete it.</p>
+  <p>Deleting a decoy also affects nested vaults and can discard unsynced changes. Device-only deletion leaves earlier cloud copies intact. For a synced decoy, deletion propagates as devices sync. Local copies on disconnected devices may remain.</p>
 
   <h2>Maps and location</h2>
   <p>If a photo or video has location metadata, opening its Info view can request a map of the approximate area from Apple Maps. Byroll uses the exact coordinate on the iPhone to place the pin. Tapping the map passes the exact location to Apple Maps. <a href="https://www.apple.com/legal/privacy/data/en/apple-maps/">Apple Maps privacy information</a></p>
 
   <h2>Retention and deletion</h2>
-  <p>You can move vault items back to Apple Photos or delete them in Byroll. Vault deletions are permanent in the app. Synced deletion changes may take time to reach iCloud and your other devices. When you move an item into the vault and approve deleting its original, Apple Photos may keep that original in its Recently Deleted collection for up to 30 days. You can review or remove it there. <a href="https://support.apple.com/en-us/104967">Apple Photos deletion information</a></p>
+  <p>You can move vault items back to Apple Photos or delete them in Byroll. By default, deleted vault items remain encrypted and recoverable for 30 days in Recently Deleted. You can permanently delete them sooner or turn off retention for future deletions. Expired files are removed when the vault is open and sync permits. Synced deletion changes may take time to reach iCloud and your other devices. When you move an item into the vault and approve deleting its original, Apple Photos may keep that original in its Recently Deleted collection for up to 30 days. You can review or remove it there. <a href="https://support.apple.com/en-us/104967">Apple Photos deletion information</a></p>
   <p>Apple handles its services under its own privacy policy. <a href="https://www.apple.com/privacy/">Apple Privacy</a></p>
 
   <h2>Support and privacy requests</h2>
